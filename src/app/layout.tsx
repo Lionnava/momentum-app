@@ -1,5 +1,5 @@
 // src/app/layout.tsx
-import './globals.css'; // ¡ESTA LÍNEA CARGA TODOS LOS ESTILOS!
+import './globals.css';
 import { Toaster } from 'react-hot-toast';
 
 export const metadata = {
@@ -7,9 +7,7 @@ export const metadata = {
   description: 'Gestión de tareas y colaboración para equipos.',
 };
 
-// Forzando un nuevo despliegue en Vercel
-export default function RootLayout({ ...
-
+// CÓDIGO CORREGIDO (solo hay una definición de RootLayout)
 export default function RootLayout({
   children,
 }: {
@@ -27,4 +25,3 @@ export default function RootLayout({
       </body>
     </html>
   );
-}

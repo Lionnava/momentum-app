@@ -3,6 +3,7 @@ import { createClient } from '@/utils/supabase/server';
 import { NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 
+
 export async function POST(request: Request) {
   try {
     // Obtener las cookies de la request
