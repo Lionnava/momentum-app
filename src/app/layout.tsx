@@ -7,7 +7,6 @@ export const metadata = {
   description: 'Gestión de tareas y colaboración para equipos.',
 };
 
-// CÓDIGO CORREGIDO (solo hay una definición de RootLayout)
 export default function RootLayout({
   children,
 }: {
@@ -16,7 +15,6 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className="antialiased">
-        {/* 'children' será cualquier página activa, incluyendo los layouts (public) y (app) */}
         {children}
         <Toaster 
           position="top-center"
@@ -25,4 +23,4 @@ export default function RootLayout({
       </body>
     </html>
   );
-  }
+} // <-- AÑADE ESTA LLAVE DE CIERRE
